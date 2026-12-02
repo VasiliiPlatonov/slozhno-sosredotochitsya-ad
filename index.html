@@ -5,6 +5,16 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Сложно сосредоточиться</title>
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
@@ -35,6 +45,80 @@
           </li>
         </ul>
       </nav>
+      <span class="header__rec" aria-hidden="true">REC</span>
+      <h1 class="display-title header__title">no focus</h1>
+      <p class="header__summary title-decor">Что делать, когда не можешь делать ничего<br />Или почему нам так сложно сконцентрироваться, особенно когда очень надо</p>
     </header>
+    <main class="content">
+      <section class="content-section">
+        <h2 class="section-heading">Почему сосредоточиться так сложно</h2>
+        <div class="content-section__items">
+          <article class="content-card">
+            <h3 class="article-heading title-decor">Многозадачность</h3>
+            <p>Когда мы переключаемся между несколькими задачами, мозгу каждый раз приходится заново восстанавливать контекст. Даже короткое уведомление может прервать работу: после него нужно вспомнить, где мы остановились и что собирались сделать дальше.</p>
+          </article>
+          <article class="content-card">
+            <h3 class="article-heading title-decor">Дофамин</h3>
+            <p>Новые сообщения и обновления обещают быструю награду. На их фоне задача с далёким результатом кажется менее привлекательной, хотя именно ей мы хотели уделить время.</p>
+          </article>
+        </div>
+      </section>
+      <section class="content-section content-section_wide">
+        <h2 class="section-heading">Что снижает концентрацию внимания</h2>
+        <div class="content-section__items">
+          <article class="content-card">
+            <h3 class="article-heading title-decor">Многозадачность</h3>
+            <p>Постоянные переключения утомляют. Если работа требует сосредоточенности, начните с одной задачи и оставьте остальные в списке, к которому можно вернуться позже.</p>
+          </article>
+          <article class="content-card">
+            <h3 class="article-heading title-decor">Еда</h3>
+            <p>Голод и жажда отвлекают так же, как внешние сигналы. Запланируйте паузу на еду и держите воду рядом, чтобы не вспоминать об этом посреди сложного этапа.</p>
+          </article>
+          <article class="content-card">
+            <h3 class="article-heading title-decor">Гаджеты</h3>
+            <p>Телефон напоминает о других делах даже без звука. Уберите его с рабочего стола и выделите отдельное время для проверки сообщений.</p>
+          </article>
+        </div>
+      </section>
+      <section class="content-section">
+        <h2 class="section-heading">Как концентрироваться лучше, чем золотая рыбка</h2>
+        <div class="content-section__items">
+          <h3 class="section-heading title-decor">5 простых (на самом деле не очень) советов</h3>
+          <article class="content-card">
+            <h4 class="article-heading title-decor article-heading_regular">Представьте небо и облака</h4>
+            <p>Заметьте отвлекающую мысль и мысленно отпустите её, как облако. Затем вернитесь к следующему конкретному шагу.</p>
+          </article>
+          <article class="content-card">
+            <h4 class="article-heading title-decor article-heading_regular">Включите музыку</h4>
+            <p>Если фоновый шум мешает, попробуйте спокойную музыку без слов. Сравните, насколько легко работать с ней и в тишине.</p>
+          </article>
+          <article class="content-card">
+            <h4 class="article-heading title-decor article-heading_regular">Прогуляйтесь</h4>
+            <p>Сделайте короткий перерыв и пройдитесь без телефона. Смена обстановки поможет вернуться к задаче со свежим вниманием. О связи прогулок с творческим мышлением можно прочитать в <a href="https://doi.org/10.1037/a0036577">исследовании</a>.</p>
+          </article>
+          <article class="content-card">
+            <h4 class="article-heading title-decor article-heading_regular">Хорошо ешьте</h4>
+            <p>Регулярные приёмы пищи помогают сохранить силы на день. Выберите удобное время для обеда и предусмотрите паузу в расписании.</p>
+          </article>
+          <article class="content-card">
+            <h4 class="article-heading title-decor article-heading_regular">Читайте</h4>
+            <p>Выделяйте время на чтение длинного текста без уведомлений. Если отвлеклись, вернитесь к последнему абзацу и продолжите с него.</p>
+          </article>
+        </div>
+      </section>
+      <section class="gallery">
+        <h2 class="gallery__heading title-decor">А можно в картинках?</h2>
+        <div class="gallery__grid">
+          <img class="gallery__image gallery__image_sunset" src="./images/sunset.png" alt="Закат над горами" loading="lazy" />
+          <img class="gallery__image gallery__image_ice-cream" src="./images/ice-cream.png" alt="Мороженое с разноцветными шариками" loading="lazy" />
+          <img class="gallery__image gallery__image_tape" src="./images/tape.png" alt="Кассета с музыкальной записью" loading="lazy" />
+          <img class="gallery__image gallery__image_books" src="./images/books.png" alt="Стопка книг" loading="lazy" />
+          <img class="gallery__image gallery__image_street" src="./images/street.png" alt="Городская улица" loading="lazy" />
+        </div>
+      </section>
+    </main>
+    <footer class="footer decorated-zone">
+      <h2 class="display-title footer__title">focus</h2>
+    </footer>
   </body>
 </html>
